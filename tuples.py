@@ -1,0 +1,10 @@
+tup=(9,8,8,7,6,5,1,4,4,3,3,2)
+# print(tup)
+# print(tup[1])
+# print(tup.index(7))
+# print(tup+(22,))
+# print(tup)
+tup=list(tup)
+tup[0]=100
+tup=tuple(tup)
+print(tup)

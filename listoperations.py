@@ -41,8 +41,32 @@
 # numbers.pop()
 # print(numbers)
 items=["milk","banana","rice","dates"]
-numbers=[1,3,4,5]
+# numbers=[1,3,4,5]
 # for i in range(len(items)):
 #     print(items[i]+" : "+str(numbers[i]))
-for items,numbers in zip(items,numbers):
-    print(items+":"+str(numbers))
+# for items,numbers in zip(items,numbers):
+#     print(items+":"+str(numbers))
+# items.remove("banana")
+# items.pop(0)
+del(items[1])
+print(items)
+# items.append("hello this is milk that is appended")
+# print(items)
+
+# items=items+["bana"]
+# print(items)
+# items.extend(["ban","fjd"])
+# print(items)
+# print(max(items))
+
+lst=[4,5,6,4,6,34,6,2]
+print(len(lst))
+lst.sort()
+print(lst)
+lst.sort(reverse=True)
+print(lst)
+
+
+
+
+
